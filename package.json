@@ -18,20 +18,20 @@
     "release": "changeset publish"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "2.0.0",
-    "@changesets/cli": "3.0.3",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@changesets/changelog-github": "2.0.1",
+    "@changesets/cli": "3.2.0",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "@sitaggart/lint-config": "workspace:*",
     "dotenv": "18.0.10",
     "husky": "9.1.7",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "oxlint-tsgolint": "7.0.2009",
     "precise-commits": "1.0.2"
   },
   "engines": {
-    "node": "26.13.1"
+    "node": "26.15.0"
   },
   "packageManager": "bun@1.4.5"
 }
