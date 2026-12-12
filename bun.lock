@@ -20,7 +20,7 @@
     },
     "packages/lint-config": {
       "name": "@sitaggart/lint-config",
-      "version": "1.1.1",
+      "version": "2.0.0",
       "devDependencies": {
         "@nkzw/oxlint-config": "2.0.1",
         "@oxlint/plugins": "1.95.0",
@@ -31,11 +31,11 @@
         "typescript": "7.0.2",
       },
       "peerDependencies": {
-        "@nkzw/oxlint-config": "^2.0.1",
-        "@oxlint/plugins": "^1.88.0",
-        "oxfmt": "^0.80.0",
-        "oxlint": "^1.88.0",
-        "oxlint-tsgolint": "^7.0.2004",
+        "@nkzw/oxlint-config": "2.0.1",
+        "@oxlint/plugins": "1.97.0",
+        "oxfmt": "0.80.0",
+        "oxlint": "1.97.0",
+        "oxlint-tsgolint": "7.0.2009",
       },
     },
   },
