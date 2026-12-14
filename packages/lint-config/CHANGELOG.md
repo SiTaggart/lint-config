@@ -1,5 +1,11 @@
 # Change Log
 
+## 2.0.1
+
+### Patch Changes
+
+- [#758](https://github.com/SiTaggart/lint-config/pull/758) [`bc34efc`](https://github.com/SiTaggart/lint-config/commit/bc34efc6e045f500e7b9422545161f8cfe6f2632) Thanks [@renovate](https://github.com/apps/renovate)! - Raise the `oxfmt` peer range from `^0.80.0` to `^0.82.0`.
+
 ## 2.0.0
 
 ### Major Changes
