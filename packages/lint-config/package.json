@@ -1,6 +1,6 @@
 {
   "name": "@sitaggart/lint-config",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "gitHead": "5ab9ad16ed50b7f5fa90a71c9efb4cbd95569a43",
   "description": "Shared oxlint and oxfmt config with the anti-slop oxlint plugin",
   "keywords": [
