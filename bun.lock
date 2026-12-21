@@ -10,6 +10,7 @@
         "@commitlint/cli": "21.3.0",
         "@commitlint/config-conventional": "21.3.0",
         "@sitaggart/lint-config": "workspace:*",
+        "@types/node": "26.6.12",
         "dotenv": "18.0.10",
         "husky": "9.1.7",
         "oxfmt": "0.83.0",
