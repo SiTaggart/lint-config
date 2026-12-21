@@ -49,12 +49,15 @@ const base: OxlintConfig = {
  */
 export function defineConfig(config: OxlintConfig = {}): OxlintConfig {
   const { extends: extended = [], ignorePatterns: extra = [], options, ...rest } = config;
+  const typeAware = options?.typeAware ?? true;
 
   return {
     ...rest,
     extends: [base, ...extended],
     ignorePatterns: [...ignorePatterns, ...extra],
-    options: { typeAware: true, ...options },
+    options: typeAware
+      ? { typeAware: true, ...options }
+      : { ...options, typeAware: false, typeCheck: false },
   };
 }
 
