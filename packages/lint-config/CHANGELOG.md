@@ -1,5 +1,31 @@
 # Change Log
 
+## 3.0.0
+
+### Major Changes
+
+- [#756](https://github.com/SiTaggart/lint-config/pull/756) [`8cfbe7d`](https://github.com/SiTaggart/lint-config/commit/8cfbe7d01a59541097659ee469094ff23ec281b5) Thanks [@renovate](https://github.com/apps/renovate)! - Raise the `@nkzw/oxlint-config` peer from `^2.0.1` to `^4.0.0`. v4 requires `oxlint` `>=1.94.0`, so the `oxlint` and `@oxlint/plugins` peers move from `^1.88.0` to `^1.94.0`.
+
+  v4 enables the overlapping anti-slop checks as `quality/` rules. `defineConfig()` keeps those `quality/` rules and does not also enable the vendored copies. Overrides and disable comments for those checks use the `quality/` name, for example `quality/no-unknown-type-aliases`. Anti-slop rules the preset does not ship stay on, including `anti-slop/no-runtime-typeof` with `allowInTypeGuards: true`.
+
+### Minor Changes
+
+- [#749](https://github.com/SiTaggart/lint-config/pull/749) [`ec0eebe`](https://github.com/SiTaggart/lint-config/commit/ec0eebebc40c31f4cde26850081348860fbb2260) Thanks [@renovate](https://github.com/apps/renovate)! - Pin peer dependencies to exact versions. Consumers must install these versions.
+
+  - `@nkzw/oxlint-config` from `^4.0.0` to `4.2.1`
+  - `@oxlint/plugins` from `^1.94.0` to `1.98.0`
+  - `oxfmt` from `^0.83.0` to `0.83.0`
+  - `oxlint` from `^1.94.0` to `1.98.0`
+  - `oxlint-tsgolint` from `^7.0.2004` to `7.1.2000`
+
+### Patch Changes
+
+- [#762](https://github.com/SiTaggart/lint-config/pull/762) [`5b7bceb`](https://github.com/SiTaggart/lint-config/commit/5b7bceb1342d3af5fd3b09b85909a916f8ae4876) Thanks [@renovate](https://github.com/apps/renovate)! - Raise the `oxfmt` peer range from `^0.82.0` to `^0.83.0`.
+
+- [#758](https://github.com/SiTaggart/lint-config/pull/758) [`bc34efc`](https://github.com/SiTaggart/lint-config/commit/bc34efc6e045f500e7b9422545161f8cfe6f2632) Thanks [@renovate](https://github.com/apps/renovate)! - Raise the `oxfmt` peer range from `^0.80.0` to `^0.82.0`.
+
+- [#762](https://github.com/SiTaggart/lint-config/pull/762) [`5b7bceb`](https://github.com/SiTaggart/lint-config/commit/5b7bceb1342d3af5fd3b09b85909a916f8ae4876) Thanks [@renovate](https://github.com/apps/renovate)! - Turn `options.typeCheck` off when `defineConfig()` sets `typeAware: false`. `@nkzw/oxlint-config` 4.2 enables type checking, and Oxlint rejects type checking without type-aware linting.
+
 ## 2.0.0
 
 ### Major Changes
